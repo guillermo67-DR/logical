@@ -1,0 +1,11 @@
+let grade = 85;
+let attendance = 90;
+console.log(grade > 70 && attendance > 80);
+let isAdmin = false;
+let isModerator = true;
+console.log(isAdmin || isModerator);
+let number = 10;
+console.log(number !== 0);
+let tieneEntrada = true;
+let esMayorEdad = true;
+console.log(tieneEntrada && esMayorEdad);
